@@ -1,0 +1,14 @@
+services:
+  ayo-magang:
+    build: .
+    container_name: ayo_magang_app
+    ports:
+      - "8501:8501"
+    environment:
+      - HF_HOME=/app/.cache/huggingface
+    volumes:
+      - hf_cache:/app/.cache/huggingface
+    restart: unless-stopped
+
+volumes:
+  hf_cache:

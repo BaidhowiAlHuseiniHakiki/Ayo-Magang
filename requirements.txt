@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+requests
+torch
+transformers
+sentencepiece
+protobuf
+python-docx
